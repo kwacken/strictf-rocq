@@ -1,0 +1,13 @@
+-R tactics FSN
+tactics/generic.v
+
+-R theories FSN
+theories/sysf_th.v
+theories/order.v
+theories/autosubst_ssr.v
+theories/context.v
+theories/f_type.v
+theories/lc.v
+theories/s_type.v
+theories/syss_th.v
+
